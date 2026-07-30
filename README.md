@@ -1,5 +1,9 @@
 <div align="center">
+<p align="center">
+  <img src="banner.png" width="100%">
+</p>
 
+# Hi there, I'm Aditya Chadha 👋
 # Hi there, I'm Aditya Chadha 👋
 
 ### 📊 Aspiring Data Analyst | Python • SQL • Excel • Tableau
